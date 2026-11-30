@@ -6,6 +6,7 @@ import {
     ServerCog,
     Smartphone,
 } from "lucide-react";
+import { createElement } from "react";
 
 const services = [
     {
@@ -73,7 +74,7 @@ export const SkillsSection = () => {
 
                             <div className="relative z-10 flex flex-col">
                                 <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl border border-primary/45 bg-primary/[0.07] text-primary transition-all duration-300 group-hover:border-primary/70 group-hover:bg-primary/[0.12]">
-                                    <Icon className="h-5 w-5" strokeWidth={1.8} />
+                                    {createElement(Icon, { className: "h-5 w-5", strokeWidth: 1.8 })}
                                 </div>
 
                                 <h3 className="mb-2.5 text-lg font-bold leading-tight tracking-[-0.02em] text-white">
