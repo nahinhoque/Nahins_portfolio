@@ -53,15 +53,15 @@ export const HeroSection = () => {
                             <ul className="space-y-1.5 mb-4 text-xs md:text-sm leading-relaxed text-white/75">
                                 <li className="flex items-start gap-2.5">
                                     <span className="text-primary mt-0.5">•</span>
-                                    <span><strong>Data Integrity:</strong> My bank transaction system uses idempotent transfers, rollbacks, and audit logs to prevent lost or duplicate payments.</span>
+                                    <span><strong>Backend-Focused MERN Developer:</strong> I build secure REST APIs with JWT authentication, MongoDB, and clean, readable server code.</span>
                                 </li>
                                 <li className="flex items-start gap-2.5">
                                     <span className="text-primary mt-0.5">•</span>
-                                    <span><strong>Backend-Focused MERN Developer:</strong> I build secure authentication (JWT, Clerk), clean REST APIs, and readable server code.</span>
+                                    <span><strong>Data Integrity:</strong> My bank transaction system uses idempotent transfers, multi-document transactions, rollbacks, and audit logs to prevent lost or duplicate payments.</span>
                                 </li>
                                 <li className="flex items-start gap-2.5">
                                     <span className="text-primary mt-0.5">•</span>
-                                    <span><strong>Real-Time & Payments:</strong> I’ve shipped live messaging with Socket.io and Stripe webhook payments.</span>
+                                    <span><strong>Payments & Real-Time:</strong> I’ve integrated SSLCommerz checkout with server-side validation and IPN callbacks, and shipped live messaging with Socket.IO.</span>
                                 </li>
                                 <li className="flex items-start gap-2.5">
                                     <span className="text-primary mt-0.5">•</span>
@@ -95,7 +95,7 @@ export const HeroSection = () => {
                                     </a>
 
                                     <a
-                                        href="/Resume/NahinsResUp.pdf"
+                                        href="/public/Resume/Nahin_Hoque_Resume.pdf"
                                         download
                                         className="group inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2.5 text-sm font-medium text-white/90 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-violet-400/50 hover:bg-white/[0.08] hover:text-white"
                                     >

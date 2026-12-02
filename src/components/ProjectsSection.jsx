@@ -3,19 +3,20 @@ import { ExternalLink, Github, ArrowUpRight } from "lucide-react";
 const projects = [
     {
         id: 1,
-        title: "Learning Management System",
-        description: "Comprehensive LMS platform with Clerk authentication, Quill editor, Stripe payments, and full API management for seamless course enrollments and transactions.",
-        image: "/projects/project1.png",
-        tags: ["React", "Express", "MongoDB", "Stripe"],
+        title: "Intelligence E-commerce",
+        description: "Full-stack storefront with a super-admin panel and REST API for search, filtering, reviews, orders, and CSV export. Includes SSLCommerz checkout with server-side validation, IPN callbacks, and transactional stock reservation.",
+        image: "/projects/Bank.png",
+        tags: ["React", "Express", "MongoDB", "SSLCommerz"],
         category: "Full-Stack",
         status: "Featured",
-        demoUrl: "https://lms-frontend-kohl-three.vercel.app/",
-        githubUrl: "https://github.com/nahinhoque/LMS"
+        demoUrl: "https://intelligenceecommerceshop.onrender.com/",
+        githubUrl: "https://github.com/nahinhoque/intelligence_Ecom"
+
     },
     {
         id: 2,
         title: "Real-Time Chat Application",
-        description: "Scalable chat platform featuring instant real-time communication with Socket.io, robust authentication, persistent data storage, and smooth user experience.",
+        description: "Full-stack chat app with instant two-way messaging using Socket.IO, JWT-secured sign-up and sign-in, a live online/offline presence indicator, and Cloudinary media uploads.",
         image: "/projects/project2.png",
         tags: ["React", "Socket.io", "Express", "MongoDB"],
         category: "Full-Stack",
@@ -25,14 +26,14 @@ const projects = [
     },
     {
         id: 3,
-        title: "Task Manager Application",
-        description: "Intuitive task management tool with clean, modern interface designed for maximum productivity and efficient daily workflow optimization.",
-        image: "/projects/project3.png",
-        tags: ["React", "TailwindCSS", "JavaScript"],
-        category: "Frontend",
-        status: "Complete",
-        demoUrl: "https://webdev-project-react-4.vercel.app/",
-        githubUrl: "https://github.com/nahinhoque/Webdev-Project-React--4"
+        title: "Learning Management System",
+        description: "Comprehensive LMS platform with Clerk authentication, Quill editor, Stripe payments, and full API management for seamless course enrollments and transactions.",
+        image: "/projects/project1.png",
+        tags: ["React", "Express", "MongoDB", "Stripe"],
+        category: "Full-Stack",
+        status: "Featured",
+        demoUrl: "https://lms-frontend-kohl-three.vercel.app/",
+        githubUrl: "https://github.com/nahinhoque/LMS"
     },
 ];
 
