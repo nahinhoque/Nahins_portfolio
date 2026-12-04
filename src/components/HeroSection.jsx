@@ -95,7 +95,7 @@ export const HeroSection = () => {
                                     </a>
 
                                     <a
-                                        href="/Resume/Nahin_Hoque_Resume.pdf"
+                                        href="/Resume/Abu_Nahin_Ibne_Hoque.pdf"
                                         download
                                         className="group inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2.5 text-sm font-medium text-white/90 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-violet-400/50 hover:bg-white/[0.08] hover:text-white"
                                     >
