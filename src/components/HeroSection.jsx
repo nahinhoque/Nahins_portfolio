@@ -136,7 +136,7 @@ export const HeroSection = () => {
 
                                 <div className="relative h-[380px] lg:h-full min-h-[380px] overflow-hidden rounded-[1.35rem] bg-gradient-to-br from-violet-900 to-black">
                                     <img
-                                        src="/projects/profile0.jpeg"
+                                        src="/projects/profile0.jpg"
                                         alt="Profile"
                                         className="h-full w-full object-cover object-center transition-all duration-700 group-hover:scale-105 group-hover:brightness-110"
                                     />
