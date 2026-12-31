@@ -81,7 +81,7 @@ export const ContactSection = () => {
                                     <h4 className="font-medium mr-35"> Phone</h4>
                                     <a href="tel:+8801301690144" className="mr-17 text-muted-foreground hover:text-primary transition-colors">
 
-                                        +8801301690144
+                                        +880 1879953218
                                     </a>
                                 </div>
                             </div>
@@ -94,10 +94,10 @@ export const ContactSection = () => {
                                     <MapPin className="h-6 w-6 text-primary" />
                                 </div>
                                 <div>
-                                    <h4 className="font-medium mr-35"> Location</h4>
+                                    <h4 className="font-medium mr-60"> Location</h4>
                                     <a className="text-muted-foreground hover:text-primary transition-colors mr-4">
 
-                                        Uttara, Dhaka, Bangladesh.
+                                        Ashulia DSC, birulia Dhaka, Bangladesh.
                                     </a>
                                 </div>
                             </div>

@@ -4,6 +4,7 @@ import {
     Globe,
     LayoutDashboard,
     ServerCog,
+    ShieldCheck,
     Smartphone,
 } from "lucide-react";
 import { createElement } from "react";
@@ -24,11 +25,11 @@ const services = [
         tools: ["Node.js", "Express", "JWT"],
     },
     {
-        title: "Database Design",
+        title: "API Security & Auth",
         description:
-            "Designing efficient NoSQL database schemas, indexing strategies, and data modeling using MongoDB & Mongoose.",
-        icon: Database,
-        tools: ["MongoDB", "Mongoose", "Schema Design"],
+            "Implementing JWT authentication, refresh-token rotation, role-based access control, idempotency, and audit logging.",
+        icon: ShieldCheck,
+        tools: ["JWT", "RBAC", "Idempotency"],
     },
     {
         title: "MERN Stack Web Apps",
